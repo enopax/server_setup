@@ -1,0 +1,2 @@
+# Deploy keys — forced command per app, one per line
+# command="/opt/deploy/deploy.sh myapp",no-port-forwarding,no-X11-forwarding,no-agent-forwarding ssh-ed25519 AAAA... my-deploy-key

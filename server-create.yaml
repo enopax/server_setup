@@ -1,0 +1,11 @@
+# Server creation spec (optional — for reference or tooling)
+# Edit for your cloud provider.
+
+provider: hcloud
+
+server_type: cpx22
+location: nbg1
+image: ubuntu-24.04
+
+ssh_keys:
+  - my-key

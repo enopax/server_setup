@@ -1,0 +1,10 @@
+# Server metadata (generated, not synced)
+server.yaml
+server-info.txt
+meta/
+
+# Temp files
+*.bak
+*.swp
+*.tmp
+*~
